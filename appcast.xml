@@ -6,5 +6,14 @@
     <description>Updates for SayItAll, a Mac dictation app.</description>
     <language>en</language>
     <!-- items -->
+    <item>
+      <title>0.2.0</title>
+      <pubDate>Tue, 22 Dec 2026 11:37:48 +0000</pubDate>
+      <sparkle:version>0.2.0</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>Automatic updates.</b> New versions download in the background; restart from the menu, or they install by themselves when your Mac is idle.</li><li><b>Live preview.</b> See your words in the pill while you speak.</li><li><b>Setup wizard.</b> Guided first-run setup for the microphone and Accessibility.</li></ul>]]></description>
+      <enclosure url="https://github.com/muscaiu/dictation-releases/releases/download/v0.2.0/SayItAll.zip" type="application/octet-stream" sparkle:edSignature="MrLWbX7C9n/LHs2aJmgHEjhYFFjLqfxTkuq7q8pxUWA0gMND++cpyhFVzvCQeXlTLLzAivLIQGVT6pGkUA/nDg==" length="4448646" />
+    </item>
   </channel>
 </rss>
