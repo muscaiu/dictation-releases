@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>0.2.1</title>
+      <pubDate>Tue, 22 Dec 2026 11:39:21 +0000</pubDate>
+      <sparkle:version>0.2.1</sparkle:version>
+      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>About tab.</b> Shows the version and a Check for Updates button.</li></ul>]]></description>
+      <enclosure url="https://github.com/muscaiu/dictation-releases/releases/download/v0.2.1/SayItAll.zip" type="application/octet-stream" sparkle:edSignature="EJaVgTHxQivBPFoA295m6sCBaTVUOmmiHbDSQ5Knncooo2OWi4rYVEOPdV0Y83mwCcqQy6bJnIQWHYGrvK+nBg==" length="4452555" />
+    </item>
+    <item>
       <title>0.2.0</title>
       <pubDate>Tue, 22 Dec 2026 11:37:48 +0000</pubDate>
       <sparkle:version>0.2.0</sparkle:version>
