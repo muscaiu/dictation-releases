@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>0.2.4</title>
+      <pubDate>Wed, 23 Dec 2026 10:25:16 +0000</pubDate>
+      <sparkle:version>0.2.4</sparkle:version>
+      <sparkle:shortVersionString>0.2.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>Approved by Apple.</b> SayItAll is now signed with a Developer ID and notarized, so it opens on any Mac without a security warning.</li><li><b>One-time permission check.</b> After this update macOS may ask for Microphone and Accessibility once more, because the app's signature changed. The setup screen walks you through it.</li></ul>]]></description>
+      <enclosure url="https://github.com/muscaiu/dictation-releases/releases/download/v0.2.4/SayItAll.zip" type="application/octet-stream" sparkle:edSignature="T7wv616ppODj2vT7w8BkdNUqAUI6ciouznV3j3DbfecnizA6Y8HJThoC/MOFH4YzcDM4QJIYzehZGaTQg0OgBg==" length="4571070" />
+    </item>
+    <item>
       <title>0.2.3</title>
       <pubDate>Wed, 23 Dec 2026 10:00:29 +0000</pubDate>
       <sparkle:version>0.2.3</sparkle:version>
