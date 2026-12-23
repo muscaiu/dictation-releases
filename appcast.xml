@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>0.2.2</title>
+      <pubDate>Wed, 23 Dec 2026 09:36:34 +0000</pubDate>
+      <sparkle:version>0.2.2</sparkle:version>
+      <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>Security fix.</b> Updated Sparkle to 2.11.1.</li><li><b>No more setup screen after a restart.</b> If a permission is missing, it asks only for that.</li><li><b>Updates you can see.</b> A dot on the menu bar icon when an update is ready; restart now or later. It never restarts on its own.</li><li><b>Updated notice.</b> A short note once after an update.</li></ul>]]></description>
+      <enclosure url="https://github.com/muscaiu/dictation-releases/releases/download/v0.2.2/SayItAll.zip" type="application/octet-stream" sparkle:edSignature="DuIR81H7pCZCAozoL/smu1YVODM3SCS5nwmYlNWglRkbUK1Tg02ytAqvjW+h7E0vXyCvD33eNik3aHeMyuebCw==" length="4461408" />
+    </item>
+    <item>
       <title>0.2.1</title>
       <pubDate>Tue, 22 Dec 2026 11:39:21 +0000</pubDate>
       <sparkle:version>0.2.1</sparkle:version>
