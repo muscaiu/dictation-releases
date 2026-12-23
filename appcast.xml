@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>0.2.3</title>
+      <pubDate>Wed, 23 Dec 2026 10:00:29 +0000</pubDate>
+      <sparkle:version>0.2.3</sparkle:version>
+      <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>New menu.</b> The same look as HowMuchLeft: your status and words on top, recent dictations you can click to copy, and the version, update button, Settings and Quit at the bottom.</li><li><b>Updates when you choose.</b> A small dot on the mic icon when a new version is out. Hover the update button to see what's new, then click once to install.</li><li><b>Cleaner key label.</b> The Fn key shows as a small keycap instead of an emoji.</li></ul>]]></description>
+      <enclosure url="https://github.com/muscaiu/dictation-releases/releases/download/v0.2.3/SayItAll.zip" type="application/octet-stream" sparkle:edSignature="oUBlGNtArH4Qqg2fJiVjPcnuR+TZbB7LGJI1uFVxTY/VCa+9HYYIPRcP33MsMYJNXLtTx2EHJJdieGnl9E6yDQ==" length="4569602" />
+    </item>
+    <item>
       <title>0.2.2</title>
       <pubDate>Wed, 23 Dec 2026 09:36:34 +0000</pubDate>
       <sparkle:version>0.2.2</sparkle:version>
