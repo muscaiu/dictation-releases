@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>0.2.5</title>
+      <pubDate>Thu, 24 Dec 2026 12:42:31 +0000</pubDate>
+      <sparkle:version>0.2.5</sparkle:version>
+      <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>Clear permission help.</b> If a permission is missing, the menu shows which one, with one button to turn it on.</li><li><b>One-click fix for a stuck switch.</b> If Accessibility looks on but SayItAll still can't type, click Reset and turn it on again.</li></ul>]]></description>
+      <enclosure url="https://github.com/muscaiu/dictation-releases/releases/download/v0.2.5/SayItAll.zip" type="application/octet-stream" sparkle:edSignature="nyqrpByYawPhPxlBcbQHeADPqQVK43woMejgmkz5mjffQI86RIVAWUnlPmtAsLK/6PXNoxYZGQc0OPWYYG1SCA==" length="4582562" />
+    </item>
+    <item>
       <title>0.2.4</title>
       <pubDate>Wed, 23 Dec 2026 10:25:16 +0000</pubDate>
       <sparkle:version>0.2.4</sparkle:version>
