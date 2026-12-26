@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>0.2.6</title>
+      <pubDate>Sat, 26 Dec 2026 21:12:34 +0000</pubDate>
+      <sparkle:version>0.2.6</sparkle:version>
+      <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>New name.</b> SayItAll is now SpeakInstead. Your settings, history and permissions stay as they are.</li></ul>]]></description>
+      <enclosure url="https://github.com/muscaiu/dictation-releases/releases/download/v0.2.6/SpeakInstead.zip" type="application/octet-stream" sparkle:edSignature="oN/z0i9gi4Q/Wew1F4tjJXsri8+3lDDunySHahtZqDEsBcfqOvvpYYd8LGgKa04ghGRSUQCYvwYGZ02j9r1gAg==" length="4584311" />
+    </item>
+    <item>
       <title>0.2.5</title>
       <pubDate>Thu, 24 Dec 2026 12:42:31 +0000</pubDate>
       <sparkle:version>0.2.5</sparkle:version>
