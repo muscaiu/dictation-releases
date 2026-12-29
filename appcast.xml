@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>1.0.0</title>
+      <pubDate>Tue, 29 Dec 2026 18:06:47 +0000</pubDate>
+      <sparkle:version>1.0.0</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>Version 1.0.</b> SpeakInstead is now a full release. It has everything from 0.3.0, including accounts, plans and the recording bubble fix for full-screen apps.</li></ul>]]></description>
+      <enclosure url="https://github.com/muscaiu/dictation-releases/releases/download/v1.0.0/SpeakInstead.zip" type="application/octet-stream" sparkle:edSignature="CJuXeP3PnxXuzEF9D4hQHU0fDA7EklQ8mYe58N87t2MUmEEBxy87ib5yDSddSnlClCQ2qilKWYS8YZLH2qkCBQ==" length="4734199" />
+    </item>
+    <item>
       <title>0.3.0</title>
       <pubDate>Tue, 29 Dec 2026 17:46:49 +0000</pubDate>
       <sparkle:version>0.3.0</sparkle:version>
